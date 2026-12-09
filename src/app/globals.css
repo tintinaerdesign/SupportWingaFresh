@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #0f1115;
+  --foreground: #f8fafc;
+  --body: #cbd5e1;
+  --muted: #94a3b8;
+  --accent: #22c55e;
+  --accent-deep: #16a34a;
+  --panel: #171b22;
+  --panel-line: #334155;
+  --accent-soft: rgba(34, 197, 94, 0.14);
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-foreground: var(--foreground);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+  --color-panel: var(--panel);
+  --color-panel-line: var(--panel-line);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: var(--font-line-seed), "Segoe UI", sans-serif;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
